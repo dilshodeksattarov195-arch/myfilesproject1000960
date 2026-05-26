@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "tokenvender",
+        "uuid": 5113920,
+        "checksum": "92ilrf"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": true,
+        "mode": "production"
+    }
+}
